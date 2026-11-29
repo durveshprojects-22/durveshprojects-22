@@ -1,4 +1,4 @@
-## Hi, I'm Durvesh. I turn data into decisions.
+## Hi, I'm Durvesh. I turn data into meaningful insights.
 
 Data Analyst skilled in SQL, Power BI, Excel and Python. Based in Navi Mumbai, open to Data Analyst roles.
 
